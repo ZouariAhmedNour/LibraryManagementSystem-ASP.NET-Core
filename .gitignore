@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+*.pdb
+bin/
+obj/
+Debug/
+Release/
+
+# Dotnet
+*.dll
+*.log
+
+# Build artifacts
+**/bin/
+**/obj/
